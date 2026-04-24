@@ -1,0 +1,6 @@
+@ApiComisSubirKevin_HostAddress = http://localhost:5177
+
+GET {{ApiComisSubirKevin_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
